@@ -13,6 +13,9 @@ The main libraries used in this project are:
 ## 📂Dataset
 
 The dataset contains information about Netflix movies and TV shows, including:
+The dataset used in this project was obtained from **Kaggle**.
+
+🔗 **Source:** [Netflix Movies and TV Shows Dataset](https://www.kaggle.com/datasets/shivamb/netflix-shows)
 
 - 🎬 Title
 - 📺 Type
